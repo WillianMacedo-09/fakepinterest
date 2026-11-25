@@ -5,25 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="446a3fe9-f7d1-4a59-a572-a33957bd4837" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/PythonProject2.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PythonProject2.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/criar_banco.py" beforeDir="false" afterPath="$PROJECT_DIR$/criar_banco.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/forms.py" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/forms.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/routes.py" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/routes.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/templates/criarconta.html" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/templates/criarconta.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/templates/feed.html" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/templates/feed.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/templates/homepage.html" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/templates/homepage.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/templates/navbar.html" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/templates/navbar.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/templates/perfil.html" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/templates/perfil.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fakepinterest/teste.py" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/teste.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/layout/feed.html" beforeDir="false" afterPath="$PROJECT_DIR$/layout/feed.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/layout/homepage.html" beforeDir="false" afterPath="$PROJECT_DIR$/layout/homepage.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/layout/perfil.html" beforeDir="false" afterPath="$PROJECT_DIR$/layout/perfil.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
