@@ -8,7 +8,9 @@ app = Flask(__name__)
 
 uri = os.getenv("DATABASE_URL", "sqlite:///comunidade.db")
 if uri.startswith("postgres://"):
-    uri = uri.replace("postgres://", "postgresql://", 1)
+    uri = uri.replace("postgres://", "postgresql+psycopg2://", 1)
+elif uri.startswith("postgresql://"):
+    uri = uri.replace("postgresql://", "postgresql+psycopg2://", 1)
 
 app.config["SQLALCHEMY_DATABASE_URI"] = uri
 app.config["SECRET_KEY"] = os.getenv("SECRET_KEY", "chave-so-para-teste-local")
