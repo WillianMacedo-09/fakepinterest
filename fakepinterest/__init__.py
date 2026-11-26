@@ -1,15 +1,25 @@
-
 from flask import Flask
 from flask_sqlalchemy import SQLAlchemy
 from flask_login import LoginManager
 from flask_bcrypt import Bcrypt
 import os
+
 app = Flask(__name__)
-app.config["SQLALCHEMY_DATABASE_URI"] =os.getenv("DATABASE_URL")
-app.config["SECRET_KEY"] = "461e4f0da66d3674ee8508b93f7a46f6"
+
+uri = os.getenv("DATABASE_URL", "sqlite:///comunidade.db")
+if uri.startswith("postgres://"):
+    uri = uri.replace("postgres://", "postgresql://", 1)
+
+app.config["SQLALCHEMY_DATABASE_URI"] = uri
+app.config["SECRET_KEY"] = os.getenv("SECRET_KEY", "chave-so-para-teste-local")
 app.config["UPLOAD_FOLDER"] = "static/fotos_posts"
+
 database = SQLAlchemy(app)
 bcrypt = Bcrypt(app)
 login_manager = LoginManager(app)
 login_manager.login_view = "homepage"
-from fakepinterest import routes
+
+from fakepinterest import routes, models
+
+with app.app_context():
+    database.create_all()
