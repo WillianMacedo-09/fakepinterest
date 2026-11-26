@@ -1,4 +1,4 @@
-from flask import render_template, url_for, redirect
+from flask import render_template, url_for, redirect, abort
 from fakepinterest import app, database, bcrypt
 from fakepinterest.models import Usuario, Foto
 from flask_login import login_required, login_user, logout_user, current_user
@@ -72,3 +72,24 @@ def logout():
 def feed():
     fotos = Foto.query.order_by(Foto.data_criacao.desc()).all()
     return render_template("feed.html", fotos=fotos)
+@app.route("/excluir-foto/<int:id_foto>", methods=["POST"])
+@login_required
+def excluir_foto(id_foto):
+  foto = Foto.query.get_or_404(id_foto)
+
+  if foto.id_usuario != current_user.id:
+    abort(403)
+
+  if foto.imagem and foto.imagem != "default.png":
+    caminho = os.path.join(
+        os.path.abspath(os.path.dirname(__file__)),
+        app.config["UPLOAD_FOLDER"],
+        foto.imagem,
+    )
+    if os.path.exists(caminho):
+      os.remove(caminho)
+
+  database.session.delete(foto)
+  database.session.commit()
+
+  return redirect(url_for("perfil", id_usuario=current_user.id))

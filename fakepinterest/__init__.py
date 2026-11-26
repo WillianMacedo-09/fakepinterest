@@ -14,7 +14,7 @@ elif uri.startswith("postgresql://"):
 
 app.config["SQLALCHEMY_DATABASE_URI"] = uri
 app.config["SECRET_KEY"] = os.getenv("SECRET_KEY", "chave-so-para-teste-local")
-app.config["UPLOAD_FOLDER"] = "static/fotos_posts"
+app.config["UPLOAD_FOLDER"] = os.path.join(app.root_path, "static/fotos_posts")
 
 database = SQLAlchemy(app)
 bcrypt = Bcrypt(app)

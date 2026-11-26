@@ -5,7 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="446a3fe9-f7d1-4a59-a572-a33957bd4837" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fakepinterest/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fakepinterest/routes.py" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/routes.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fakepinterest/static/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/static/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fakepinterest/templates/perfil.html" beforeDir="false" afterPath="$PROJECT_DIR$/fakepinterest/templates/perfil.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/layout/homepage.html" beforeDir="false" afterPath="$PROJECT_DIR$/layout/homepage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/layout/perfil.html" beforeDir="false" afterPath="$PROJECT_DIR$/layout/perfil.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/layout/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/layout/style.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
